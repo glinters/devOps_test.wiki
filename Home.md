@@ -1,1 +1,1 @@
-Welcome to the devOps_test wiki!
+Šeit būs apraksts par mājaslapu
