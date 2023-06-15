@@ -4,11 +4,11 @@
 
 ## Procesa izstrādes kritēriji
 
-- Definition of Ready (DoR)
+- [Definition of Ready (DoR)](https://github.com/glinters/devOps_test/wiki/Definition-of-Ready) - kritēriji, lai uzskatītu uzdevumu par gatavu darbam
 
-- Definition of Done (DoD)
+- [Definition of Done (DoD)](https://github.com/glinters/devOps_test/wiki/Definition-of-Done) - kritēriji, lai uzskatītu uzdevumu par pabeigtu
 
-- Acceptance criteria (AC)
+- [Acceptance criteria (AC)](https://github.com/glinters/devOps_test/wiki/Acceptance-Criteria) - kritēriji, lai novērtētu uzdevuma rezultātu
 
 ## Koda branching kritēriji
 
