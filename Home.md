@@ -18,7 +18,7 @@ apraksts ?!
 
 Projekta izstrādes informācija ir pieejama šajā wiki.
 
-repo readme: galvenais readme fails, kas satur informāciju par repozitoriju. Vadoties pēc tā var atrast nepieciešamo tehnisko informāciju par projektu.
+[readme](https://github.com/glinters/devOps_test/blob/main/README.md) - galvenais repo readme fails, kas satur informāciju par repozitoriju. Vadoties pēc tā var atrast nepieciešamo tehnisko informāciju par projektu.
 
 ## Atbalsts
 
