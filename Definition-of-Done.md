@@ -2,3 +2,4 @@
 2. Iespēja/funkcija/labojums darbojas kā paredzēts
 3. Ir veikta piegāde pirmsprodukcijas vidē
 4. Ir veikti testi pirmsprodukcijas vidē
+5. Rezultāts atbilst UI/UX un tehniskajiem standartiem.
